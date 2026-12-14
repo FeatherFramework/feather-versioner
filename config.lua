@@ -25,12 +25,24 @@ Config = {
             repository = 'FeatherFramework/feather-loadscreen',
             channel = 'stable'
         },
+        ['feather-mysql'] = {
+            repository = 'FeatherFramework/feather-mysql',
+            channel = 'stable'
+        },
         ['feather-menu-v2'] = {
             repository = 'FeatherFramework/feather-menu-v2',
             channel = 'prerelease'
         },
         ['feather-core'] = {
             repository = 'FeatherFramework/feather-core',
+            channel = 'stable'
+        },
+        ['feather-audit'] = {
+            repository = 'FeatherFramework/feather-audit',
+            channel = 'stable'
+        },
+        ['feather-access'] = {
+            repository = 'FeatherFramework/feather-access',
             channel = 'stable'
         },
         ['feather-economy'] = {
@@ -49,6 +61,10 @@ Config = {
             repository = 'FeatherFramework/feather-world',
             channel = 'stable'
         },
+        ['feather-weather'] = {
+            repository = 'FeatherFramework/feather-weather',
+            channel = 'stable'
+        },
         ['feather-pvp'] = {
             repository = 'FeatherFramework/feather-pvp',
             channel = 'stable'
@@ -59,6 +75,14 @@ Config = {
         },
         ['feather-hud'] = {
             repository = 'FeatherFramework/feather-hud',
+            channel = 'stable'
+        },
+        ['feather-chat'] = {
+            repository = 'FeatherFramework/feather-chat',
+            channel = 'stable'
+        },
+        ['feather-medical'] = {
+            repository = 'FeatherFramework/feather-medical',
             channel = 'stable'
         },
         ['feather-character'] = {
@@ -81,30 +105,6 @@ Config = {
             repository = 'FeatherFramework/feather-authority',
             channel = 'stable'
         },
-        ['feather-admin'] = {
-            repository = 'FeatherFramework/feather-admin',
-            channel = 'stable'
-        },
-        ['feather-shops'] = {
-            repository = 'FeatherFramework/feather-shops',
-            channel = 'stable'
-        },
-        ['feather-settings'] = {
-            repository = 'FeatherFramework/feather-settings',
-            channel = 'stable'
-        },
-        ['feather-chat'] = {
-            repository = 'FeatherFramework/feather-chat',
-            channel = 'stable'
-        },
-        ['feather-medical'] = {
-            repository = 'FeatherFramework/feather-medical',
-            channel = 'stable'
-        },
-        ['feather-audit'] = {
-            repository = 'FeatherFramework/feather-audit',
-            channel = 'stable'
-        },
         ['feather-jobs'] = {
             repository = 'FeatherFramework/feather-jobs',
             channel = 'stable'
@@ -119,6 +119,18 @@ Config = {
         },
         ['feather-contracts'] = {
             repository = 'FeatherFramework/feather-contracts',
+            channel = 'stable'
+        },
+        ['feather-admin'] = {
+            repository = 'FeatherFramework/feather-admin',
+            channel = 'stable'
+        },
+        ['feather-shops'] = {
+            repository = 'FeatherFramework/feather-shops',
+            channel = 'stable'
+        },
+        ['feather-settings'] = {
+            repository = 'FeatherFramework/feather-settings',
             channel = 'stable'
         },
         ['feather-versioner'] = {
